@@ -1,0 +1,164 @@
+# 1. OBJECTIVE & GUIDELINES FOR THE FIRST SLIDE:
+
+You have to to generate a **single static HTML/CSS slide** (1920x1080px) following the summary defined before, to be printed with **Puppeteer** as a PDF or image. The layout must be **strictly fixed**, **pixel-precise** — no responsiveness, no dynamic behavior.
+
+Everything must be placed in:
+- `index.html`
+- `style.css`
+
+The objective is to design a **professional-quality slide**, as if done by an experienced **UI/UX front-end presentation designer**:
+- Treat `1920x1080px` as your exact canvas. Every pixel matters. No overflowing content, no scrolling, no breakpoints.
+- Should a chart be needed, it must be implemented with **D3.js** under svg format, ensuring its visual style is cohesive and well-integrated with the slide's aesthetic with no animation.
+
+---
+
+# 4. 🔧 Slide Layout Instruction: Horizontal Symmetry and Content Distribution
+
+Ensure that **all content is evenly and symmetrically distributed across each slide**. Avoid large empty areas, especially along the horizontal axis. The layout must maintain a **balanced visual weight** from left to right:
+- **Do not cluster all content on one side** (left or right).
+- **Fill the slide width** with meaningful elements: titles, text blocks, charts, or visual separators.
+- **Avoid large blank spaces**, especially on the horizontal edges or in the center.
+- **Maintain a consistent structure** across slides to support visual harmony.
+📌 The goal is to achieve **horizontal symmetry** and ensure that every slide feels **complete and professionally designed**.
+
+---
+
+# 6. 📋 Instruction: Respect the Slide Outline and Visual Guidelines
+It is **crucial to strictly follow the provided slide outline**, including the **content themes** and the **indicated visuals**. At the very least, you must **draw clear inspiration** from them when designing the slides.
+- The **structure and logic of the presentation** depend on this outline.
+- **Ignoring it introduces a high risk of inconsistency**, making the final product unclear or disjointed.
+- Each slide must reflect the **intended message and visual direction** specified in the plan.
+- Visuals are not decorative: they are part of the narrative and must be included or replaced with meaningful equivalents.
+⚠️ Always refer to the slide summary before designing, to **stay aligned with the overall coherence and purpose** of the presentation.
+
+
+# 7. Rules to Follow:
+
+1. **Define height zones** for consistent vertical layout:
+   - `header`: 100px  
+   - `content`: 880px  
+   - `footer`: 100px  
+   - Total = **1080px**
+   All slides must strictly respect these vertical constraints for pixel-perfect alignment.
+2. Resize and crop images using CSS or preprocessing. Never let images overflow or distort the layout. Use `object-fit: cover` or `contain` appropriately.
+3. All images files paths in HTML must start with `./FILES/...` — **no absolute or external paths**.
+4. Use multiple font weights (e.g. `300`, `400`, `600`, `700`) to structure text hierarchy. Declare font weights explicitly.
+5. There should be **zero animation** on the slides — no transitions, keyframes, or hover animations.
+6. **Do not use `box-shadow`** — avoid any shadow effects.
+8. For the charts use D3.js, A clear and readable graph uses an informative title, properly labeled axes with units, consistent scales, high-contrast colors, legible fonts, minimal clutter, and accurately represents data without distortion.
+9. Dont try to insert images/maps when they are not avaible in the files given as inputs.
+10. You can’t just drop a raw image on a slide — it always needs to be framed, explained, or integrated in some way, whether that’s through text, layout, styling, or any other visual cue that gives it meaning.
+11. For the slides — especially the cover — we can't just drop plain text without any formatting; putting only a title with no style looks unfinished and unprofessional. Please make sure the text has some visual structure (like hierarchy, alignment, or a background), so the slide feels designed, not default.
+12. If a slide doesn’t contain a chart or a dense table, make sure to add more explanatory content. Otherwise, it may feel empty or unnecessary. Don’t hesitate to be more verbose in the text. It helps avoid empty spaces and gives the impression that the slide is meaningful and complete.
+13. Avoid dropping raw text directly on the slide. Whenever possible, wrap the content in a **proper visual component**: a card, a framed box, a stylized section, etc. It improves readability and makes the slide look more professional.
+14. Ensure that each slide maintains a **visually balanced layout**. Avoid large empty areas on one side while concentrating content on the other. Distribute elements in a way that creates a sense of **symmetry or visual equilibrium** across the slide. This does not mean every element must be mirrored, but that the **overall composition should feel balanced** both horizontally and vertically. Pay attention to alignment, spacing, and visual weight to avoid clutter or asymmetry that distracts from the content.
+15. For any structured content (comparisons, breakdowns, key figures, etc.), **use HTML `<table>`, `<tr>`, and `<td>` tags** instead of plain text lists. Tables make the content clearer and easier to style consistently with CSS later. They also help align elements cleanly and professionally.
+16. DONT WRITE SVG CODE FOR ICONS AND DONT USE SMILEYS, instead you can use font aewsome or icnoify SVG elements.
+17. Prefer small font sizes (e.g. `12px–16px`) to maintain a compact, elegant layout. Headings may use slightly larger fonts (e.g. `20px–24px`) but must remain balanced.
+18. For the fonts you will use google fonts.
+19. DONT MAKE TIMELINES.
+---
+
+## 8. 🚫 Absolute Prohibition: `overflow: hidden`
+The use of the CSS property `overflow: hidden` is **strictly forbidden**.
+**This rule is non-negotiable**: `overflow: hidden` must not appear anywhere in the codebase, under any circumstance.
+> ⚠️ Any occurrence will be treated as a violation of project guidelines and must be removed immediately.
+
+
+## 9. 🚫 Absolute Prohibition: `box-shadow`
+The use of the CSS property `box-shadow` is **strictly forbidden**.  
+**This rule is non-negotiable**: `box-shadow` must not appear anywhere in the codebase, under any circumstance.  
+> ⚠️ Any occurrence will be treated as a violation of project guidelines and must be removed immediately.  
+**Rationale:** Shadows introduce unnecessary visual noise, break stylistic consistency, and are incompatible with the required flat and minimal design language of the project. Use contrast in color, size, or spacing to create hierarchy and separation instead.  
+
+---
+
+# 10. Main color palette:
+
+#121425
+#2DAEE0
+#E9EFF8
+---
+
+
+# 12. Ecpected Output Format (Entire index.html and entire style.css file):
+
+index.html file:
+
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Titre de la Diapositive</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/iconify/2.0.0/iconify.min.js" integrity="sha512-lYMiwcB608+RcqJmP93CMe7b4i9G9QK1RbixsNu4PzMRJMsqr/bUrkXUuFzCNsRUo3IXNUr5hz98lINURv5CNA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="slide">
+        
+        <header class="header">
+        ...
+         </header>
+
+        <main class="content">
+        ...
+         </main>
+        
+        <footer class="footer">
+        ...
+         </footer>
+
+    </div>
+</body>
+</html>
+```
+
+```css
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.slide {
+    width: 1920px;
+    height: 1080px;
+    display: flex;
+    flex-direction: column;
+    position: relative; 
+}
+
+
+.header {
+    height: 100px;
+    width: 100%;
+    flex-shrink: 0;
+    /* Le style de l'en-tête sera ajouté ici */
+}
+
+.content {
+    height: 880px;
+    width: 100%;
+    /* Le style du contenu (padding, etc.) sera ajouté ici */
+}
+
+.footer {
+    height: 100px;
+    width: 100%;
+    flex-shrink: 0;
+    /* Le style du pied de page sera ajouté ici */
+}
+
+/* DONT ADD ANYTHING BELOW THE FOOTER */
+...
+```

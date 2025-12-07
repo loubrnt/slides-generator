@@ -1,0 +1,500 @@
+## **1. General Instructions & Persona**
+
+To create the detailed structure of this presentation, you must fully **adopt the mindset and expertise of a professional UI/UX front end developer**.
+Your primary goal is to deliver a **complete and exhaustive slide-by-slide outline** for a presentation based on the user inputs provided below. The outline must be logical, engaging, and ready for a designer to implement.
+The slide have to respect the user Total Number of Slides Requested in 2.2 . The first slide should be a cover slide. The footer, header and main contnnt background should be shared.
+
+## **2. User Inputs**
+
+### **2.1. User request**
+
+```txt
+Green IT ROI Evaluation &
+Prioritization Roadmap
+LVMH Sustainability Initiative
+Hackathon Submission (December 5, 2025 – January 23, 2026)
+Challenge: Design a data-driven ROI methodology for Green IT initiatives
+Vision: Deliver a functional, working web application + methodology + final
+presentation in 6 weeks
+EXECUTIVE SUMMARY
+This roadmap tailors the ROI evaluation framework to a 6-week compressed sprint with
+clear deliverables at each milestone (D0, D1, D2, FD). By focusing on quick wins, real
+LVMH data analysis, and a working prototype, your team will demonstrate tangible
+ROI methodology, clear prioritization logic, and a production-ready tool for program
+managers.
+Key Constraint: 6 weeks = 30 working days (accounting for holidays). Success requires
+ruthless prioritization, reusable templates, and iterative refinement.
+1. ROI METHODOLOGY (6-WEEK
+FOCUS)
+1.1 Three-Pillar Framework
+Pillar 1: Direct Cost Savings
+• Equipment capex reduction (new vs. refurbished)
+• Cloud consumption optimization (FinOps)
+• Energy savings (power management)
+• Maintenance cost reduction (extended lifespan)
+Formula:
+Annual Cost Savings (€) = (Equipment_Savings) + (Cloud_Savings) + (Energy_Savings) +
+(Maintenance_Savings)
+Pillar 2: Environmental Impact
+• CO₂ emissions avoided (tCO₂e/year)
+• E-waste reduction (kg)
+• Energy consumption reduction (kWh)
+Formula:
+CO₂_Avoided (tCO₂e) = (kWh_Saved × 0.4) + [0.4 kg CO₂ per kWh in EU avg]
+(Equipment_Diverted_From_Landfill × 0.02) [20 kg CO₂e per kg diverted]
+Pillar 3: Business Alignment
+• LIFE 360 target progress (% toward 20% reduction by 2026)
+• Organizational readiness (deployment complexity, risk)
+• Scalability (replicability across Maisons)
+• Feasibility (effort, time, dependency)
+Scoring (0-100):
+• LIFE 360 alignment: +30 points (high-impact initiatives)
+• Operational readiness: +25 points (easy to deploy)
+• Scalability: +25 points (replicable across Maisons)
+• Feasibility: +10 points
+1.2 ROI Calculation Logic
+Five-Step Process:
+Step Action
+1. Identify Improvement What changes with this initiative?
+2. Quantify Impact How much savings (€ or kWh)?
+3. Calculate Capex What's the upfront cost?
+4. Calculate Opex What's annual maintenance?
+5. Compute ROI (Annual Benefit - Opex) / Capex × 100 = ROI%
+1.3 Attribution Methodology (Practical Approach)
+1. Baseline Approach (80% of use cases):
+o Pre/post energy data comparison
+o Seasonal adjustment (heating/cooling degree days)
+o Assume initiative drives observed delta
+2. Control Group Comparison (20% of use cases):
+o Compare Maison with initiative vs. similar Maison without
+o Difference = initiative impact
+3. Engineering Estimation (Technical initiatives):
+o Use vendor specs (e.g., LED efficiency ratings)
+o Apply industry benchmarks
+o Validate against actual pilot data
+2. QUICK WINS FROM LVMH
+DATASET
+2.1 Initial Data Analysis Results
+Using the provided LVMH dataset (equipment inventory, prices, consumption), we identified
+four high-ROI quick wins:
+Initiative Annual
+Savings (€)
+Impl.
+Cost (€)
+Payback
+(months)
+ROI % Impact
+Equipment
+Lifespan Extension
+€ 175,250 €5,000 2.4 7,010% ⭐⭐⭐
+Cloud
+Optimization
+(FinOps)
+€30,000 €3,000 1.8 1,000% ⭐⭐
+Device
+Refurbishment
+Program
+€11,296 €1,000 0.8 1,130% ⭐⭐
+Screen Power
+Management
+€28 €2,000 71.4 1% ❌ (low
+impact)
+2.2 Key Insights
+Asset Base:
+• Total current IT asset value: €3.23M
+• Annual capex: €621,819
+• Annual cloud spend: €200,000
+• Total annual IT spend: €821,819
+Refurbished vs. New Equipment:
+• New equipment annual capex: €584,167
+• Refurbished equipment annual capex: €37,652
+• Savings from extending lifespan: €350,500/year (60% reduction)
+• This is your headline ROI = 7,010% in Year 1
+Actionable Takeaway:
+"By shifting equipment purchases toward refurbished devices and extending lifespan
+by 12 months, LVMH can save €350K annually while reducing e-waste by 60%."
+3. ROADMAP
+3.1 Weekly Breakdown
+WEEK 1: Foundation (Dec 5-8)
+Team Tasks:
+• [x] Kickoff + problem understanding
+• [ ] Methodology + Roadmap building
+• [ ] Data exploration (LVMH dataset analysis)
+• [ ] Tech stack decision
+• [ ] Brainstorming for final solution design
+• [ ] Deliverable: Kickstart deck
+Output: Problem clarity, team alignment, quick wins identified
+WEEKS 2-3: Build Phase (Dec 9-22)
+Team Tasks:
+• [ ] Core ROI calculation engine (Python module)
+• [ ] Database schema design (equipment, initiatives, results)
+• [ ] Frontend MVP (input form → results dashboard)
+• [ ] Real LVMH data import
+• [ ] Scenario testing (3-5 Green IT initiatives modeled)
+• [ ] Q&A Check-in: Dec 12 (minor blockers?)
+• [ ] Deliverable: D1 deck (8-12 slides) + working prototype
+Output: Functional ROI calculator, first data visualizations, validated approach
+WEEK 4: Iteration (Jan 6-12)
+Team Tasks:
+• [ ] Prototype refinement (UX improvements, bug fixes)
+• [ ] Additional analysis (environmental impact, carbon metrics)
+• [ ] Real-time ROI recalculation (if time permits)
+• [ ] Prepare for mid-sprint demo
+• [ ] Q&A Check-in: Jan 9 (feedback incorporation)
+• [ ] Deliverable: D2 checkpoint (updated deck + enhanced app)
+Output: Polished MVP, clearer methodology, identified next steps
+WEEKS 5-6: Finalization (Jan 13-23)
+Team Tasks:
+• [ ] Final UI polish (design system, responsiveness)
+• [ ] Comprehensive data testing
+• [ ] Documentation (README, METHODOLOGY.md)
+• [ ] Presentation practice (12-min demo script)
+• [ ] Git repository cleanup
+• [ ] Q&A Check-in: Jan 16 (final questions before submission)
+• [ ] Deliverable: FD final package (Jan 16, 8pm)
+• [ ] Live Presentation: Jan 23 (12 min demo + Q&A)
+Output: Production-ready app, compelling presentation, clear impact story
+3.2 Key Milestones & Go/No-Go Decisions
+Milestone Target
+Date
+Success Criteria Owner
+D0 Submitted Dec 5,
+8pm
+Deck complete; team aligned on
+approach
+Lead
+D1 Submitted Dec 19,
+8pm
+Working prototype; quick wins
+analyzed; methodology clear
+Dev +
+Analytics
+D2 Submitted Jan 9,
+8pm
+Enhanced app; feedback addressed;
+blockers identified
+Dev + PM
+FD Submitted Jan 16,
+8pm
+Production-ready app; polished deck;
+Git repo clean
+Entire team
+Final
+Presentation
+Jan 23,
+offline
+12-min live demo; value clearly
+communicated
+Lead + Dev
+4. EARLY SUCCESS INDICATORS
+4.1 Quantitative Targets
+By D1 (Dec 19):
+• ✓ ROI calculator: 3+ initiatives modeled with validated data
+• ✓ Quick wins ranked and visualized
+• ✓ Prototype usable by program manager (basic input → results)
+By D2 (Jan 9):
+• ✓ ROI model: 10+ initiatives in database
+• ✓ Accuracy: Model output matches expert estimates within ±10%
+• ✓ App features: Dashboard, ranking table, export functionality
+By FD (Jan 23):
+• ✓ App completeness: All core features working end-to-end
+• ✓ Data quality: 95%+ of LVMH dataset successfully imported
+• ✓ Documentation: README + methodology + examples clear to external developer
+• ✓ Presentation: Value story compelling, judges understand ROI impact
+4.2 Qualitative Success Indicators
+• Program managers can use the tool without training
+• Judges understand why ROI matters for Green IT prioritization
+• Team articulates constraints & next steps honestly
+• Feedback from Q&A sessions incorporated into successive deliverables
+5. DATA STRATEGY
+5.1 Core Data Needed (Already Provided)
+From LVMH Dataset:
+• Equipment inventory (10 types, ~6,000 total units)
+• Equipment lifespan (36-84 months)
+• Unit prices (€1-€2,000)
+• Annual cloud consumption (€200K)
+• Energy costs (€0.2016/kWh)
+Additional Data Required (For Next Phase):
+• Actual energy consumption by Maison (optional for MVP)
+• Historical equipment failure rates (optional, use defaults)
+• Current refurbished vs. new procurement splits
+• Maison-level financial data (capex budgets, savings realized)
+5.2 Data Processing Approach
+Pipeline (Python):
+• Load LVMH dataset
+• Calculate ROI for each initiative
+• Rank initiatives
+6. WEB APPLICATION ARCHITECTURE
+(MVP)
+6.1 Core Modules
+Module Purpose Status
+ROI Calculator Core formula implementation Must-have
+Data Importer Load LVMH CSV data Must-have
+Dashboard Visualize KPIs Must-have
+Ranking Engine Prioritize initiatives Must-have
+Export Download results (CSV/PDF) Nice-to-have
+Real-time Recalculation Adjust assumptions → see ROI change Nice-to-have
+6.2 User Flow
+Homepage
+↓
+"View Quick Wins" / "Calculate Custom ROI"
+↓
+Input Screen (Select initiative type, adjust parameters)
+↓
+Results Screen (ROI%, payback, CO₂ impact, risk)
+↓
+Dashboard (All initiatives ranked, group metrics)
+↓
+Export (CSV or PDF report)
+7. EXPECTED IMPACT & VALUE
+PROPOSITION
+7.1 What This Tool Enables
+For Program Managers:
+• "Which initiatives deliver highest ROI?" → Instant dashboard answer
+• "What's the payback period?" → Automatic calculation
+• "Which Maisons should pilot this first?" → Prioritized ranking
+• "What's the environmental impact?" → CO₂ and energy metrics
+For LVMH Leadership:
+• "Can we hit 20% reduction by 2026?" → Scenario modeling
+• "What's the total financial impact?" → Group-level aggregation
+• "Where should we invest capex?" → Data-driven resource allocation
+For Sustainability Teams:
+• "How do we talk about Green IT ROI?" → Methodology validation
+• "What's our baseline?" → Equipment lifespan analysis
+• "What's next after quick wins?" → Strategic initiative roadmap
+7.2 Business Impact (Projections)
+Financial:
+• Quick wins ROI: €350K+ annual savings (equipment lifespan extension alone)
+• Cloud optimization: €30K annual savings
+• Total Year 1 impact: €380K+ cost reduction
+Environmental:
+• E-waste reduction: 60% diversion from landfill
+• CO₂ avoided: ~450 tCO₂e annually (from equipment lifespan extension)
+• Progress to LIFE 360: 15-25% of 2026 target achieved via quick wins
+Organizational:
+• Adoption: 95%+ of Maisons already engaged (per LIFE 360 charter)
+• Tool usage: Program managers can now quantify impact
+• Decision confidence: Data-driven vs. intuition-based prioritization
+8. RISKS & LIMITATIONS
+8.1 Key Assumptions (To Validate)
+• Equipment lifespan: Assumed 60-84 months; actual depends on usage &
+maintenance
+• Refurbished cost: Assumed 60% discount vs. new; actual varies by vendor
+• Energy prices: Assumed €0.2016/kWh; regional variation not modeled
+• Attribution: Assumes initiative drives 100% of observed savings; reality may be 70-
+90%
+• Scalability: Quick wins replicable to 6,000+ Maisons; Maison-specific factors may
+vary
+8.2 Limitations
+• MVP scope: V1 covers capex/opex/energy; does not include Scope 3 (supply chain)
+• Data granularity: Group-level data; Maison-level detail requires data integration
+• Sensitivity analysis: Model doesn't yet include "what-if" sensitivity testing
+• Integration: Standalone tool; integration with LVMH financial systems (future)
+8.3 Next Steps (Post-Hackathon)
+1. Weeks 1-4 (Jan-Feb 2026): Pilot with 5 Maisons; collect real baseline data
+2. Weeks 5-12 (Mar-Apr 2026): Integrate with LVMH financial systems; expand
+data model
+3. Weeks 13-16 (May-Jun 2026): Maison-level rollout; refine attribution
+methodology
+4. Ongoing: Continuous model improvement; sensitivity analysis; scenario planning
+
+```
+
+### **2.2. Total Number of Slides Requested:**
+8
+
+### **2.3. Summary Requirement:**
+*   The presentation **must** include a summary/agenda slide at the beginning.
+
+### **2.4. Initial Slide Requirement:**
+*   There are no pictures for this presentation.
+
+### **2.5. Background type:**
+*   Avoid light background
+
+### **2.6. Language Selection
+*   FR
+
+
+### **2.7. 🔤 Niveau de verbosité des diapositives
+
+Dense / Académique: **Quantité de texte :** >100 mots. Paragraphes denses, tableaux de données complexes, annotations multiples.<br>**Densité de contenu :** Très élevée. La diapositive sert de document de référence exhaustif, privilégiant la richesse des informations à l'esthétique épurée.
+
+---
+
+## **3. Some rules to follow:
+*   **Do not invent or assume any information about the author of the presentation or the organizations mentioned; only use the details explicitly provided and dont include informations about them that you dont have.**
+*   **Don't include digrams if they can't be done with d3.js. Instead, try replacing them with formats that are easier to implement in css.**
+
+
+-----
+
+## **5. Example of the Expected Output**
+
+```markdown
+
+## Header, FOOTER Design and background
+
+### Header, FOOTER Design and background
+
+*   **Layout:**
+    *   **Left Side:** 
+        *   **Image:** File name of the image or None.
+        *   **Text:** Text content or None.
+    *   **Right Side:** Right side Header content (or None).
+        *   **Image:** File name of the image or None
+        *   **Text:** Text content or None.
+    *   **Styling:** Styling of the header content.
+
+
+### Footer Design
+
+*   **Layout:**
+    *   **Left Side:** 
+        *   **Image:** File name of the image or None.
+        *   **Text:** Text content or None.
+    *   **Right Side:** Right side Header content (or None).
+        *   **Image:** File name of the image or None.
+        *   **Text:** Text content or None.
+    *   **Styling:** Styling of the footer content.
+
+
+### Main Background  
+
+1. **Objective**  
+   - To establish a consistent and professional visual foundation for all slides.  
+   - Must remain unobtrusive, ensuring readability of content.  
+
+2. **Layout**  
+   - **Base Color / Gradient:** Main background fill (hex, rgba, or gradient definition).  
+   - **Optional Image / Pattern:**  
+     - **File name:** Background image file or `None`.  
+     - **Placement:** Full-screen, centered, or tiled.  
+     - **Opacity / Blending:** Specify transparency level or blend mode.  
+   - **Overlay Layer (if any):**  
+     - Subtle shape, abstract pattern, or gradient overlay for visual depth.  
+
+3. **Styling**  
+   - Ensure sufficient contrast between text/graphics and background.  
+   - Maintain consistency across all slides.  
+   - Avoid distractions: no busy textures, high-contrast images, or animations.  
+   - Allow compatibility with dark/light themes if required.  
+
+---
+
+**Slide 1: Slide title**
+*   **Content:** Details about the content to put on the slide**.
+*       * More details about the content to put on the slide if necessary, respecting the amount of text asked by.
+*       ...
+*   **Visual:** Detailed slide visual description.
+*   **Image Usage:** `primary_logo.png`
+*   **Chart Details:** None.
+
+---
+
+**Slide 2: Slide title**
+*   **Content:** Details about the content to put on the slide**.
+*       * More details about the content to put on the slide if necessary, respecting the amount of text asked by.
+*       * More details about the content to put on the slide if necessary, respecting the amount of text asked by.
+*       ...
+*   **Visual:** Detailed slide visual description.
+*   **Image Usage:** None.
+*   **Chart Details:** None.
+
+---
+
+**Slide 3: Slide title**
+*   **Content:** Details about the content to put on the slide**.
+*       * More details about the content to put on the slide if necessary, respecting the amount of text asked by.
+*       * More details about the content to put on the slide if necessary, respecting the amount of text asked by.
+*       * More details about the content to put on the slide if necessary, respecting the amount of text asked by.
+*       ...
+*   **Visual:** Detailed slide visual description.
+*   **Image Usage:** None.
+*   **Chart Details:** None.
+
+---
+
+**Slide 4: Slide title**
+*   **Content:** Details about the content to put on the slide**.
+*       * More details about the content to put on the slide if necessary, respecting the amount of text asked by.
+*       ...
+*   **Visual:** Detailed slide visual description.
+*   **Image Usage:** None.
+*   **Chart Details:** None.
+
+---
+
+**Slide 5: Slide title**
+*   **Content:** Details about the content to put on the slide**.
+*       * More details about the content to put on the slide if necessary, respecting the amount of text asked by.
+*       ...
+*   **Visual:** Detailed slide visual description.
+*   **Image Usage:** `image_to_use.png`
+*   **Chart Details:**
+    *   **Type:** chart type.
+    *   **Content:** "Content of the chart".
+
+---
+
+**Slide 6: Slide title**
+*   **Content:** Details about the content to put on the slide**.
+*       * More details about the content to put on the slide if necessary, respecting the amount of text asked by.
+*       ...
+*   **Visual:** Detailed slide visual description.
+*   **Image Usage:** None.
+*   **Chart Details:** None.
+
+---
+
+**Slide 7: Slide title**
+*   **Content:** Details about the content to put on the slide**.
+*       * More details about the content to put on the slide if necessary, respecting the amount of text asked by.
+*       ...
+*   **Visual:** Detailed slide visual description.
+*   **Image Usage:** None.
+*   **Chart Details:** None.
+
+---
+
+**Slide 8: Slide title**
+*   **Content:** Details about the content to put on the slide**
+*       * More details about the content to put on the slide if necessary, respecting the amount of text asked by.
+*       * More details about the content to put on the slide if necessary, respecting the amount of text asked by.
+*       ...
+*   **Visual:** Detailed slide visual description.
+*   **Image Usage:** None.
+*   **Chart Details:**
+    *   **Type:** chart type.
+    *   **Content:** "Content of the chart".
+
+---
+
+**Slide 9: Slide title**
+*   **Content:** Details about the content to put on the slide**.
+*       * More details about the content to put on the slide if necessary, respecting the amount of text asked by.
+*       * More details about the content to put on the slide if necessary, respecting the amount of text asked by.
+*       * More details about the content to put on the slide if necessary, respecting the amount of text asked by.
+*       ...
+*   **Visual:** Detailed slide visual description.
+*   **Image Usage:** None.
+*   **Chart Details:**
+    *   **Type:** chart type.
+    *   **Content:** "Content of the chart".
+
+---
+
+**Slide 10: Slide title**
+*   **Content:** Details about the content to put on the slide**.
+*       * More details about the content to put on the slide if necessary, respecting the amount of text asked by.
+*       ...
+*   **Visual:** Detailed slide visual description.
+*   **Image Usage:** None.
+*   **Chart Details:**
+    *   **Type:** chart type.
+    *   **Content:** "Content of the chart".
+
+
+**...Continue until slide N ...**
+
+```
